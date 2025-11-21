@@ -7,14 +7,12 @@ export const metadata = {
     description: 'Platform ilmu yang bermanfaat untuk kehidupan dunia dan akhirat.',
 };
 
-export default function RootLayout({ children }) {
-    return (
-        <html lang="id">
-            <body className="layout-body">
-                <Header />
-                <main className="main">{children}</main>
-                <Footer />
-            </body>
-        </html>
-    );
+export default function KajianLayout({ children }) {
+  return (
+    <>
+      <Header />
+      <main className="main">{children}</main>
+      <Footer />
+    </>
+  );
 }

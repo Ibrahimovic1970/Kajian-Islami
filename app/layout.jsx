@@ -9,13 +9,11 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-    return (
-        <html lang="id">
-            <body className="layout-body">
-                <Header />
-                <main className="main">{children}</main>
-                <Footer />
-            </body>
-        </html>
-    );
+  return (
+    <html lang="id">
+      <body className="layout-body">
+        {children} {/* Semua layout child masuk di sini */}
+      </body>
+    </html>
+  );
 }
