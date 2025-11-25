@@ -22,8 +22,8 @@ export default function Footer() {
                     <div className="footer-col">
                         <h4 className="footer-subtitle">Kontak</h4>
                         <address className="footer-contact">
-                            <p>📧 info@nurilmi.com</p>
-                            <p>📱 +62 812-3456-7890</p>
+                            <p>📧 <a href="mailto:info@nurilmi.com">info@nurilmi.com</a></p>
+                            <p>📱 <a href="tel:+6281234567890">+62 812-3456-7890</a></p>
                         </address>
                     </div>
                 </div>

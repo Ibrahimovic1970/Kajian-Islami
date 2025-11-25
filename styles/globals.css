@@ -1,3 +1,5 @@
+/* styles/globals.css */
+
 * {
     margin: 0;
     padding: 0;
@@ -55,7 +57,9 @@ body {
 .main {
     flex: 1;
     padding-top: 80px;
-    /* ✅ JARAK AMAN DARI HEADER STICKY */
+    /* JARAK AMAN DARI HEADER STICKY */
+    padding-bottom: 80px;
+    /* JARAK AMAN DARI FOOTER */
 }
 
 .container {
@@ -107,7 +111,7 @@ h3::before {
 p {
     margin-bottom: 1.25rem;
     font-size: 1.05rem;
-    color: #444;
+    color: black;
 }
 
 em {
@@ -123,7 +127,7 @@ em {
     unicode-bidi: bidi-override;
     display: inline-block;
     margin: 0 0.25rem;
-    color: #2E5D4F;
+    color: #1A1A1A;
 }
 
 .header {
@@ -666,6 +670,7 @@ em {
     opacity: 0.7;
 }
 
+/* RESPONSIF */
 @media (max-width: 768px) {
     .hero-section {
         height: 75vh;

@@ -12,7 +12,6 @@ export default function KajianLayout({ children }) {
     <>
       <Header />
       <main className="main">{children}</main>
-      <Footer />
     </>
   );
 }
